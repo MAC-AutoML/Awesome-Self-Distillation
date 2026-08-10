@@ -92,6 +92,7 @@ This repository tracks papers where a large model **improves itself without rely
 | 2026-05 | [OGLS-SD: On-Policy Self-Distillation with Outcome-Guided Logit Steering for LLM Reasoning](https://arxiv.org/abs/2605.12400) | arXiv | - | Reasoning | Calibrates self-teacher logits using outcome-level correctness signals to reduce reflection-induced teacher bias. |
 | 2026-05 | [Respecting Self-Uncertainty in On-Policy Self-Distillation for Efficient LLM Reasoning](https://arxiv.org/abs/2605.13255) | arXiv | - | Efficient reasoning | **EGRSD / CL-EGRSD** gates token updates by teacher entropy and reward-grounded direction, preserving uncertainty-aware reasoning. |
 | 2026-05 | [UniSD: Towards a Unified Self-Distillation Framework for Large Language Models](https://arxiv.org/abs/2605.06597) | arXiv | - | Unified framework | Integrates multi-teacher agreement, EMA stabilization, token-level contrastive learning, feature matching, and divergence clipping. |
+| 2026-06 | [Learning from the Self-future: On-policy Self-distillation for dLLMs](https://arxiv.org/abs/2606.18195) | arXiv | [Code](https://github.com/xingzhejun/d-opsd-code) [![Stars](https://img.shields.io/github/stars/xingzhejun/d-opsd-code?style=social)](https://github.com/xingzhejun/d-opsd-code) | Diffusion LLM reasoning | **d-OPSD (dLLM)** uses self-generated answers as suffix-conditioned self-teachers and step-level supervision aligned with iterative denoising. |
 
 <a id="context-continual-and-experiential-learning"></a>
 
